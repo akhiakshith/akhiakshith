@@ -4,6 +4,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&pause=1000&color=E10600&center=true&vCenter=true&width=600&lines=DATA+SCIENTIST;SOFTWARE+ENGINEER;F1+STRATEGY+ANALYST;COMPUTER+VISION+DEVELOPER" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <a href="https://akshith-portfolio-tau.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Website-E10600?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio Website" />
+  </a>
+  <a href="https://www.linkedin.com/in/akshithpachipulusu" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
 ---
 
 ### 🏎️ About Me
@@ -12,6 +21,7 @@ I am a Data Scientist and Software Engineer passionate about sports analytics, t
 - 📈 Currently focusing on: **Lap time degradation modeling & race simulation engine design**
 - 🛠️ Tech specialties: **Python, OpenCV, Pandas, JS, and Data Visualization**
 - 📬 Connect with me: **[akshithakhi25@gmail.com](mailto:akshithakhi25@gmail.com)**
+- 💼 Interactive Portfolio: **[akshith-portfolio-tau.vercel.app](https://akshith-portfolio-tau.vercel.app)**
 
 ---
 
